@@ -57,6 +57,9 @@ npm run dev
 | `PORT` | No (default: 3000) | Server port |
 | `NODE_ENV` | No (default: development) | `development`, `production`, or `test` |
 | `CORS_ORIGIN` | Production only | Allowed origin URL |
+| `GMAIL_USER` | Yes | Gmail address used to send and receive contact emails |
+| `GMAIL_PASS` | Yes | Gmail app password |
+| `RECAPTCHA_SECRET_KEY` | Yes | reCAPTCHA v3 secret key |
 
 ## Adding a new endpoint
 

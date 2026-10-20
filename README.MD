@@ -18,9 +18,9 @@ npm run install:all
 
 ### 2. Configure environment variables
 
-**Frontend** — copy and fill in production URLs:
+**Frontend** — copy and fill in URLs and reCAPTCHA site key:
 ```bash
-cp frontend/.env.development frontend/.env.production
+cp frontend/.env.example frontend/.env
 ```
 
 **Backend** — copy and fill in secrets:
@@ -58,3 +58,12 @@ pm2 reload my-portfolio-cms
 ```
 
 Frontend is static — serve the `frontend/dist/` folder with nginx.
+
+## CMS admin panel
+
+The CMS is not exposed publicly. Open an SSH tunnel from your machine:
+```bash
+ssh -L 1337:127.0.0.1:1337 user@your-server
+```
+
+Then open http://localhost:1337/admin while the SSH session is running.
